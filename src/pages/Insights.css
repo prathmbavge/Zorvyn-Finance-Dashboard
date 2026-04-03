@@ -1,0 +1,88 @@
+.insights-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.insight-card {
+  display: flex;
+  gap: 1rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast);
+}
+
+.insight-card:hover {
+  transform: translateY(-2px);
+}
+
+.insight-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  background-color: var(--bg-surface-hover);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-primary);
+}
+
+.insight-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.insight-card p {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+}
+
+.insight-action {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--brand-primary);
+  background-color: var(--brand-surface);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+.insight-card.highlight {
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+  color: white;
+  border: none;
+}
+
+.insight-card.highlight h3,
+.insight-card.highlight p {
+  color: white;
+}
+
+.insight-card.highlight .insight-icon {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.insight-card.highlight .insight-action {
+  background-color: white;
+  color: var(--brand-primary);
+}
+
+.insight-card.warning .insight-icon {
+  color: var(--warning-color);
+  background-color: rgba(217, 119, 6, 0.1);
+}
